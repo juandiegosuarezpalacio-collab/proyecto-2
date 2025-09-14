@@ -1,0 +1,76 @@
+{
+  "routes": {
+    "Hotel Campestre Montecarlo": [
+      4.566,
+      -75.751
+    ],
+    "Valle de Cocora": [
+      4.637,
+      -75.487
+    ],
+    "Salento": [
+      4.637,
+      -75.57
+    ],
+    "Filandia": [
+      4.674,
+      -75.659
+    ],
+    "Recuca": [
+      4.514,
+      -75.646
+    ],
+    "Quimbaya": [
+      4.623,
+      -75.763
+    ],
+    "Casa al Revés": [
+      4.514,
+      -75.646
+    ],
+    "Montenegro (pueblo)": [
+      4.566,
+      -75.751
+    ],
+    "Termales Santa Rosa": [
+      4.87,
+      -75.542
+    ],
+    "Puerto Alejandría (Balsaje)": [
+      4.509,
+      -75.806
+    ]
+  },
+  "tourRoutes": {
+    "tour-cocora-salento": [
+      "Hotel Campestre Montecarlo",
+      "Salento",
+      "Valle de Cocora",
+      "Hotel Campestre Montecarlo"
+    ],
+    "tour-quimbaya-filandia-recuca": [
+      "Hotel Campestre Montecarlo",
+      "Filandia",
+      "Recuca",
+      "Quimbaya",
+      "Hotel Campestre Montecarlo"
+    ],
+    "tour-recuca-casa-al-reves-pueblo": [
+      "Hotel Campestre Montecarlo",
+      "Recuca",
+      "Casa al Revés",
+      "Montenegro (pueblo)",
+      "Hotel Campestre Montecarlo"
+    ],
+    "tour-termas": [
+      "Hotel Campestre Montecarlo",
+      "Termales Santa Rosa",
+      "Hotel Campestre Montecarlo"
+    ],
+    "tour-balsaje": [
+      "Hotel Campestre Montecarlo",
+      "Puerto Alejandría (Balsaje)",
+      "Hotel Campestre Montecarlo"
+    ]
+  }
+}

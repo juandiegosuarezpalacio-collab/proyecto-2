@@ -1,0 +1,105 @@
+[
+  {
+    "id": "tour-cocora-salento",
+    "title": "City Tour Opción 1 – Cocora y Salento",
+    "summary": "Caminata por el Valle de Cocora (palma de cera, miradores y naturaleza) y visita a Salento (Calle Real, mirador, artesanías y gastronomía).",
+    "schedule": "Salida 8:00 AM | Regreso 5:00 PM",
+    "duration": "Día completo",
+    "includes": [
+      "Transporte",
+      "Guía local",
+      "Tiempo libre para fotos y compras"
+    ],
+    "excludes": [
+      "Entradas opcionales",
+      "Alimentación"
+    ],
+    "tips": [
+      "Llevar chaqueta ligera y protector solar",
+      "Calzado cómodo para caminar"
+    ],
+    "image": "images/render_p4.png"
+  },
+  {
+    "id": "tour-quimbaya-filandia-recuca",
+    "title": "City Tour Opción 2 – Quimbaya, Filandia y Finca Cafetera Recuca",
+    "summary": "Filandia con su mirador y artesanías; experiencia cafetera completa en la Finca Recuca; cierre en Quimbaya con su esencia cultural.",
+    "schedule": "Salida 8:00 AM",
+    "duration": "Medio día – Día completo (según tiempos)",
+    "includes": [
+      "Transporte",
+      "Guía especializado"
+    ],
+    "excludes": [
+      "Entradas a Recuca",
+      "Consumos personales"
+    ],
+    "tips": [
+      "Llevar gorra y agua",
+      "Consultar disponibilidad del mirador"
+    ],
+    "image": "images/render_p5.png"
+  },
+  {
+    "id": "tour-recuca-casa-al-reves-pueblo",
+    "title": "City Tour Opción 3 – Recuca (Finca Cafetera), Casa al Revés y Pueblo",
+    "summary": "Inmersión cafetera en Recuca; experiencia visual en Casa al Revés; paseo por un pueblo cercano para fotos y compras.",
+    "schedule": "Salida 8:00 AM",
+    "duration": "Medio día",
+    "includes": [
+      "Transporte",
+      "Guía especializado"
+    ],
+    "excludes": [
+      "Entradas",
+      "Alimentación"
+    ],
+    "tips": [
+      "Batería extra para el celular (muchas fotos)",
+      "Zapatos cómodos"
+    ],
+    "image": "images/render_p6.png"
+  },
+  {
+    "id": "tour-termas",
+    "title": "Termales",
+    "summary": "Relájate en cálidas aguas termales; plan perfecto para desconectar y recargar energía.",
+    "schedule": "Segundo turno recomendado: 8:00 AM",
+    "duration": "2 horas y media aprox.",
+    "includes": [
+      "Transporte",
+      "Guía"
+    ],
+    "excludes": [
+      "Entradas a termales",
+      "Consumos"
+    ],
+    "tips": [
+      "Llevar vestido de baño y sandalias",
+      "Toalla y cambio de ropa"
+    ],
+    "image": "images/render_p7.png"
+  },
+  {
+    "id": "tour-balsaje",
+    "title": "¡Nuevo! Balsaje por el Río La Vieja",
+    "summary": "Balsas de guadua por el Río La Vieja con paisajes cafeteros, fauna y baño opcional.",
+    "schedule": "Salida 8:00 AM | Regreso 3:30 PM aprox.",
+    "duration": "Medio día – Día completo",
+    "includes": [
+      "Transporte",
+      "Guía fluvial",
+      "Chaleco salvavidas",
+      "Seguro básico"
+    ],
+    "excludes": [
+      "Alimentación",
+      "Gastos personales"
+    ],
+    "tips": [
+      "Bloqueador solar",
+      "Ropa liviana de secado rápido"
+    ],
+    "image": "images/render_p2.png"
+  }
+]
